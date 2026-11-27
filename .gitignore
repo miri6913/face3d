@@ -1,0 +1,25 @@
+# Photos (third-party samples or personal) stay local
+data/inputs/*
+!data/inputs/README.md
+
+# FLAME is licensed: never commit or redistribute it
+data/flame/*
+!data/flame/README.md
+
+outputs/
+
+# Model weights
+data/weights/*
+!data/weights/README.md
+*.part
+*.pth
+*.pt
+*.pkl
+*.npz
+*.tar
+*.ckpt
+*.task
+
+__pycache__/
+.pytest_cache/
+.superpowers/
